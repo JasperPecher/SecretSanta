@@ -1,6 +1,6 @@
 # Secret Santa
 
-🎅🏻 Simple Secret Santa App to create a group, write a wishlist and then draw names without being tracked or enter personal data. 🎁
+🎅🏻 Simple Secret Santa App to create a group, write a wishlist and then draw names without the need to enter personal data or email adresses. 🎁
 
 ## Tech Stack
 
